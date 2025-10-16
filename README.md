@@ -19,13 +19,21 @@ Power Query – Data transformation and modeling
 
 📈 Key Metrics
 Metric	Description
+
 Total Employees	1470
+
 Total Attrition	237 employees
+
 Attrition Rate	16.1% overall
+
 Average Age	36.92 years
+
 Average Salary	₹6.5K (per month)
+
 Average Tenure	7.01 years
+
 🔍 Dashboard Insights
+
 1. Attrition by Education
 
 Highest attrition among Life Sciences (38%) and Medical (27%) backgrounds.
